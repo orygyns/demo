@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Ibaco Ice Cream | Crafted Happiness</title>
+
+<meta name="description"
+content="Discover premium handcrafted ice creams, sundaes, cakes and desserts from Ibaco Ice Cream. Explore flavours, parlours, franchise opportunities and more.">
+
+<meta name="keywords"
+content="Ibaco, Ice Cream, Premium Desserts, Ice Cream Parlours, Franchise, Flavours">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+:root{
+--primary:#c8102e;
+--primary-dark:#9f0f25;
+--secondary:#e53950;
+--cream:#fffdfd;
+--dark:#1d1d1d;
+--light:#ffffff;
+--glass:rgba(255,255,255,0.15);
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+overflow-x:hidden;
+color:var(--dark);
+}
+
+section{
+padding:100px 0;
+}
+
+.section-title{
+font-size:3rem;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.section-subtitle{
+color:#777;
+max-width:700px;
+margin:auto;
+}
+
+.btn-ibaco{
+background:var(--primary);
+color:white;
+padding:14px 30px;
+border-radius:50px;
+font-weight:600;
+transition:.4s;
+}
+
+.btn-ibaco:hover{
+background:var(--primary-dark);
+transform:translateY(-3px);
+color:white;
+}
+
+.btn-outline-ibaco{
+border:2px solid var(--primary);
+color:var(--primary);
+padding:12px 28px;
+border-radius:50px;
+font-weight:600;
+}
+
+.btn-outline-ibaco:hover{
+background:var(--primary);
+color:white;
+}
+
+.navbar{
+backdrop-filter:blur(20px);
+background:rgba(255,255,255,.75);
+box-shadow:0 5px 25px rgba(0,0,0,.05);
+}
+
+.navbar-brand{
+font-size:2rem;
+font-weight:800;
+color:var(--primary);
+}
+
+.nav-link{
+font-weight:500;
+margin-left:10px;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:
+linear-gradient(rgba(200,16,46,.25),rgba(0,0,0,.45)),
+url('https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=2000&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:4.5rem;
+font-weight:800;
+line-height:1.1;
+}
+
+.hero p{
+font-size:1.2rem;
+max-width:600px;
+margin:25px 0;
+}
+
+.hero-card{
+background:rgba(255,255,255,.12);
+border:1px solid rgba(255,255,255,.2);
+backdrop-filter:blur(15px);
+padding:30px;
+border-radius:25px;
+}
+
+.flavour-card{
+background:white;
+border:none;
+border-radius:25px;
+overflow:hidden;
+transition:.4s;
+box-shadow:0 10px 40px rgba(0,0,0,.08);
+}
+
+.flavour-card:hover{
+transform:translateY(-10px);
+}
+
+.flavour-card img{
+height:250px;
+object-fit:cover;
+}
+
+.flavour-card h5{
+font-weight:700;
+}
+
+.promo{
+background:
+linear-gradient(135deg,#c8102e,#e53950);
+color:white;
+border-radius:40px;
+padding:80px;
+overflow:hidden;
+}
+
+.highlight-card{
+background:white;
+padding:40px;
+border-radius:25px;
+text-align:center;
+height:100%;
+box-shadow:0 10px 30px rgba(0,0,0,.06);
+}
+
+.highlight-card i{
+font-size:3rem;
+color:var(--primary);
+}
+
+.cta{
+background:
+linear-gradient(rgba(0,0,0,.5),
+rgba(0,0,0,.5)),
+url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=2000&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+text-align:center;
+border-radius:40px;
+}
+
+.testimonial{
+background:white;
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,.06);
+height:100%;
+}
+
+.gallery img{
+height:300px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.04);
+}
+
+.newsletter{
+background:white;
+border-radius:35px;
+padding:70px;
+box-shadow:0 10px 40px rgba(0,0,0,.08);
+}
+
+footer{
+background:#1c1c1c;
+color:white;
+padding:80px 0 30px;
+border-top:4px solid #c8102e;
+}
+
+.footer-links a{
+display:block;
+text-decoration:none;
+color:#bbb;
+margin-bottom:10px;
+}
+
+.footer-links a:hover{
+color:white;
+}
+
+.social-icons a{
+font-size:1.3rem;
+margin-right:15px;
+color:white;
+}
+
+
+::selection{
+background:#c8102e;
+color:white;
+}
+
+
+@media(max-width:991px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.section-title{
+font-size:2.2rem;
+}
+
+.promo{
+padding:40px;
+}
+
+.newsletter{
+padding:40px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg fixed-top">
+<div class="container">
+
+<a class="navbar-brand" href="#">
+IBACO
+</a>
+
+<button class="navbar-toggler"
+type="button"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto align-items-lg-center">
+
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="flavours.html">Flavours</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="parlours.html">Parlours</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="franchise.html">Franchise</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+<li class="nav-item ms-lg-3">
+<a class="btn btn-ibaco"
+href="parlours.html">
+Find Parlour
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<div class="row align-items-center">
+
+<div class="col-lg-7">
+
+<h1>
+Crafted Happiness<br>
+In Every Scoop
+</h1>
+
+<p>
+Experience luxurious handcrafted ice creams,
+cakes, sundaes and desserts created with premium
+ingredients and unforgettable flavours.
+</p>
+
+<div class="d-flex gap-3 flex-wrap">
+
+<a href="flavours.html"
+class="btn btn-ibaco">
+Explore Flavours
+</a>
+
+<a href="franchise.html"
+class="btn btn-outline-light">
+Become a Partner
+</a>
+
+</div>
+
+</div>
+
+<div class="col-lg-5 mt-5 mt-lg-0">
+
+<div class="hero-card">
+
+<h4 class="fw-bold">
+Premium Since Day One
+</h4>
+
+<p>
+From signature scoops to indulgent desserts,
+Ibaco brings families together through exceptional
+taste experiences.
+</p>
+
+<div class="row text-center">
+
+<div class="col-4">
+<h3>150+</h3>
+<small>Parlours</small>
+</div>
+
+<div class="col-4">
+<h3>50+</h3>
+<small>Flavours</small>
+</div>
+
+<div class="col-4">
+<h3>1M+</h3>
+<small>Customers</small>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FLAVOURS -->
+
+<section>
+
+<div class="container text-center">
+
+<h2 class="section-title">
+Signature Flavours
+</h2>
+
+<p class="section-subtitle mb-5">
+Handcrafted favourites loved by dessert enthusiasts.
+</p>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="flavour-card">
+
+<img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=800&q=80"
+class="img-fluid">
+
+<div class="p-4">
+<h5>Belgian Chocolate</h5>
+<p>Rich cocoa indulgence.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="flavour-card">
+
+<img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=800&q=80"
+class="img-fluid">
+
+<div class="p-4">
+<h5>Alphonso Mango</h5>
+<p>Summer perfection in a scoop.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="flavour-card">
+
+<img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=800&q=80"
+class="img-fluid">
+
+<div class="p-4">
+<h5>Strawberry Bliss</h5>
+<p>Fresh and creamy delight.</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROMOTION -->
+
+<section>
+
+<div class="container">
+
+<div class="promo text-center">
+
+<h2 class="display-4 fw-bold">
+New Dessert Collection
+</h2>
+
+<p class="lead">
+Premium cakes, sundaes and signature creations.
+</p>
+
+<a href="flavours.html"
+class="btn btn-light btn-lg rounded-pill mt-3">
+Discover More
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- HIGHLIGHTS -->
+
+<section>
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="section-title">
+Why Customers Love Ibaco
+</h2>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-4">
+<div class="highlight-card">
+<i class="bi bi-stars"></i>
+<h4 class="mt-4">Premium Ingredients</h4>
+<p>Only the finest ingredients make it into every scoop.</p>
+</div>
+</div>
+
+<div class="col-lg-4">
+<div class="highlight-card">
+<i class="bi bi-heart-fill"></i>
+<h4 class="mt-4">Family Favourite</h4>
+<p>Creating joyful moments for every generation.</p>
+</div>
+</div>
+
+<div class="col-lg-4">
+<div class="highlight-card">
+<i class="bi bi-award-fill"></i>
+<h4 class="mt-4">Trusted Brand</h4>
+<p>Recognized for quality and consistency.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STORE CTA -->
+
+<section>
+
+<div class="container">
+
+<div class="cta p-5">
+
+<h2 class="display-5 fw-bold">
+Find An Ibaco Parlour Near You
+</h2>
+
+<p class="lead">
+Enjoy your favourite flavours at the nearest location.
+</p>
+
+<a href="parlours.html"
+class="btn btn-light rounded-pill px-5">
+Locate Now
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section>
+
+<div class="container">
+
+<div class="text-center mb-5">
+<h2 class="section-title">
+What Our Customers Say
+</h2>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="testimonial">
+★★★★★
+<p class="mt-3">
+The best premium ice cream experience.
+</p>
+<strong>Priya S.</strong>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial">
+★★★★★
+<p class="mt-3">
+Amazing flavours and beautiful ambience.
+</p>
+<strong>Rahul K.</strong>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="testimonial">
+★★★★★
+<p class="mt-3">
+Perfect destination for family celebrations.
+</p>
+<strong>Ananya R.</strong>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery">
+
+<div class="container">
+
+<div class="text-center mb-5">
+<h2 class="section-title">
+Sweet Moments
+</h2>
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80"
+class="img-fluid">
+</div>
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+class="img-fluid">
+</div>
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?auto=format&fit=crop&w=900&q=80"
+class="img-fluid">
+</div>
+
+<div class="col-md-3">
+<img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=900&q=80"
+class="img-fluid">
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- NEWSLETTER -->
+
+<section>
+
+<div class="container">
+
+<div class="newsletter text-center">
+
+<h2 class="fw-bold mb-3">
+Stay Updated
+</h2>
+
+<p>
+Get updates about new launches and exclusive offers.
+</p>
+
+<div class="row justify-content-center mt-4">
+
+<div class="col-lg-6">
+
+<div class="input-group">
+
+<input type="email"
+class="form-control form-control-lg"
+placeholder="Enter your email">
+
+<button class="btn btn-ibaco">
+Subscribe
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-4">
+
+<h3 class="fw-bold">
+IBACO
+</h3>
+
+<p>
+Premium handcrafted ice cream experiences
+for families and dessert lovers.
+</p>
+
+<div class="social-icons">
+
+<a href="#"><i class="bi bi-facebook"></i></a>
+<a href="#"><i class="bi bi-instagram"></i></a>
+<a href="#"><i class="bi bi-youtube"></i></a>
+<a href="#"><i class="bi bi-twitter-x"></i></a>
+
+</div>
+
+</div>
+
+<div class="col-lg-2 footer-links">
+<h5>Explore</h5>
+<a href="flavours.html">Flavours</a>
+<a href="parlours.html">Parlours</a>
+<a href="franchise.html">Franchise</a>
+</div>
+
+<div class="col-lg-2 footer-links">
+<h5>Company</h5>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+
+<div class="col-lg-4">
+
+<h5>Visit Us</h5>
+
+<p>
+Experience handcrafted desserts and premium
+ice cream creations at your nearest Ibaco parlour.
+</p>
+
+</div>
+
+</div>
+
+<hr class="my-4">
+
+<div class="text-center">
+© 2025 Ibaco Ice Cream. All Rights Reserved.
+</div>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

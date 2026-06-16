@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ibaco Franchise | Grow With Us</title>
+
+<meta name="description"
+content="Explore franchise opportunities with Ibaco. Join one of India's leading premium ice cream and dessert brands.">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<style>
+
+:root{
+--red:#9B1C1C;
+--cream:#FAF8F5;
+--soft:#F5EFE7;
+--dark:#222;
+--gray:#6f6f6f;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+color:var(--dark);
+overflow-x:hidden;
+}
+
+section{
+padding:100px 0;
+}
+
+.navbar{
+background:rgba(255,255,255,.85);
+backdrop-filter:blur(18px);
+box-shadow:0 5px 25px rgba(0,0,0,.05);
+}
+
+.navbar-brand{
+font-size:2rem;
+font-weight:800;
+color:var(--red);
+}
+
+.hero{
+
+min-height:80vh;
+
+display:flex;
+align-items:center;
+
+background:
+linear-gradient(
+rgba(0,0,0,.45),
+rgba(0,0,0,.45)
+),
+url("https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=2000&q=80");
+
+background-size:cover;
+background-position:center;
+
+color:white;
+}
+
+.hero h1{
+font-size:4.5rem;
+font-weight:800;
+line-height:1.1;
+}
+
+.hero p{
+font-size:1.2rem;
+max-width:650px;
+}
+
+.btn-ibaco{
+background:var(--red);
+color:white;
+padding:14px 30px;
+border-radius:50px;
+font-weight:600;
+border:none;
+}
+
+.btn-ibaco:hover{
+background:#7e1111;
+color:white;
+}
+
+.section-title{
+font-size:3rem;
+font-weight:700;
+margin-bottom:20px;
+}
+
+.section-subtitle{
+max-width:750px;
+margin:auto;
+color:var(--gray);
+}
+
+.feature-card{
+
+background:white;
+
+padding:40px;
+border-radius:25px;
+
+height:100%;
+
+box-shadow:
+0 15px 35px rgba(0,0,0,.05);
+
+transition:.4s;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+}
+
+.feature-icon{
+
+width:75px;
+height:75px;
+
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+background:rgba(155,28,28,.08);
+
+margin-bottom:25px;
+}
+
+.feature-icon i{
+font-size:2rem;
+color:var(--red);
+}
+
+.stats{
+
+background:white;
+padding:60px;
+border-radius:35px;
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.05);
+}
+
+.stat-number{
+font-size:3rem;
+font-weight:800;
+color:var(--red);
+}
+
+.timeline-item{
+
+background:white;
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:
+0 10px 30px rgba(0,0,0,.05);
+
+height:100%;
+}
+
+.timeline-number{
+
+width:60px;
+height:60px;
+
+background:var(--red);
+color:white;
+
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+font-weight:700;
+font-size:1.3rem;
+
+margin-bottom:20px;
+}
+
+.form-box{
+
+background:white;
+
+padding:50px;
+border-radius:30px;
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.06);
+}
+
+.form-control,
+.form-select{
+
+padding:15px;
+border-radius:12px;
+border:1px solid #ddd;
+}
+
+.accordion-item{
+border:none;
+margin-bottom:15px;
+border-radius:15px !important;
+overflow:hidden;
+}
+
+.accordion-button{
+font-weight:600;
+}
+
+.cta{
+
+background:
+linear-gradient(
+135deg,
+#9B1C1C,
+#C73535
+);
+
+color:white;
+
+padding:80px;
+border-radius:35px;
+text-align:center;
+}
+
+footer{
+
+background:#1b1b1b;
+color:white;
+
+padding:80px 0 30px;
+}
+
+.footer-links a{
+display:block;
+text-decoration:none;
+color:#cfcfcf;
+margin-bottom:10px;
+}
+
+.footer-links a:hover{
+color:white;
+}
+
+@media(max-width:991px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.section-title{
+font-size:2.2rem;
+}
+
+.cta{
+padding:50px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg sticky-top">
+
+<div class="container">
+
+<a class="navbar-brand" href="index.html">
+IBACO
+</a>
+
+<button class="navbar-toggler"
+data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="flavours.html">Flavours</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="parlours.html">Parlours</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active" href="franchise.html">Franchise</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="container">
+
+<h1>
+Grow With One Of India's Most Loved Dessert Brands
+</h1>
+
+<p class="mt-4">
+Join the Ibaco family and become part of a growing premium dessert experience trusted by millions of customers across India.
+</p>
+
+<a href="#enquiry"
+class="btn btn-light btn-lg rounded-pill mt-4 px-5">
+Apply Now
+</a>
+
+</div>
+
+</section>
+
+<!-- WHY PARTNER -->
+
+<section>
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="section-title">
+Why Partner With Ibaco
+</h2>
+
+<p class="section-subtitle">
+A proven business model backed by a strong brand and customer loyalty.
+</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<i class="bi bi-graph-up-arrow"></i>
+</div>
+<h4>Growing Market</h4>
+<p>
+Benefit from increasing demand for premium desserts and experiences.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<i class="bi bi-award-fill"></i>
+</div>
+<h4>Trusted Brand</h4>
+<p>
+Leverage strong customer trust and nationwide recognition.
+</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="feature-card">
+<div class="feature-icon">
+<i class="bi bi-people-fill"></i>
+</div>
+<h4>Operational Support</h4>
+<p>
+Training, launch support, marketing and business guidance.
+</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section>
+
+<div class="container">
+
+<div class="stats">
+
+<div class="row text-center">
+
+<div class="col-md-3">
+<div class="stat-number">150+</div>
+<p>Locations</p>
+</div>
+
+<div class="col-md-3">
+<div class="stat-number">50+</div>
+<p>Premium Flavours</p>
+</div>
+
+<div class="col-md-3">
+<div class="stat-number">1M+</div>
+<p>Customers</p>
+</div>
+
+<div class="col-md-3">
+<div class="stat-number">20+</div>
+<p>Years Growth</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROCESS -->
+
+<section>
+
+<div class="container">
+
+<div class="text-center mb-5">
+<h2 class="section-title">
+Franchise Journey
+</h2>
+</div>
+
+<div class="row g-4">
+
+<div class="col-lg-3">
+<div class="timeline-item">
+<div class="timeline-number">1</div>
+<h5>Application</h5>
+<p>Submit your franchise enquiry.</p>
+</div>
+</div>
+
+<div class="col-lg-3">
+<div class="timeline-item">
+<div class="timeline-number">2</div>
+<h5>Evaluation</h5>
+<p>Location and business assessment.</p>
+</div>
+</div>
+
+<div class="col-lg-3">
+<div class="timeline-item">
+<div class="timeline-number">3</div>
+<h5>Approval</h5>
+<p>Finalize agreements and planning.</p>
+</div>
+</div>
+
+<div class="col-lg-3">
+<div class="timeline-item">
+<div class="timeline-number">4</div>
+<h5>Launch</h5>
+<p>Open and start serving customers.</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FAQ -->
+
+<section style="background:white;">
+
+<div class="container">
+
+<div class="text-center mb-5">
+<h2 class="section-title">
+Frequently Asked Questions
+</h2>
+</div>
+
+<div class="accordion" id="faq">
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button"
+data-bs-toggle="collapse"
+data-bs-target="#faq1">
+What support does Ibaco provide?
+</button>
+</h2>
+
+<div id="faq1"
+class="accordion-collapse collapse show"
+data-bs-parent="#faq">
+<div class="accordion-body">
+Training, setup support, branding and marketing guidance.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+data-bs-toggle="collapse"
+data-bs-target="#faq2">
+Do I need previous experience?
+</button>
+</h2>
+
+<div id="faq2"
+class="accordion-collapse collapse"
+data-bs-parent="#faq">
+<div class="accordion-body">
+Business experience is helpful but not mandatory.
+</div>
+</div>
+</div>
+
+<div class="accordion-item">
+<h2 class="accordion-header">
+<button class="accordion-button collapsed"
+data-bs-toggle="collapse"
+data-bs-target="#faq3">
+How long does approval take?
+</button>
+</h2>
+
+<div id="faq3"
+class="accordion-collapse collapse"
+data-bs-parent="#faq">
+<div class="accordion-body">
+Timelines vary based on location and evaluation.
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ENQUIRY FORM -->
+
+<section id="enquiry">
+
+<div class="container">
+
+<div class="text-center mb-5">
+<h2 class="section-title">
+Start Your Franchise Journey
+</h2>
+</div>
+
+<div class="form-box">
+
+<form>
+
+<div class="row g-4">
+
+<div class="col-md-6">
+<input type="text"
+class="form-control"
+placeholder="Full Name">
+</div>
+
+<div class="col-md-6">
+<input type="email"
+class="form-control"
+placeholder="Email Address">
+</div>
+
+<div class="col-md-6">
+<input type="tel"
+class="form-control"
+placeholder="Phone Number">
+</div>
+
+<div class="col-md-6">
+<input type="text"
+class="form-control"
+placeholder="City">
+</div>
+
+<div class="col-12">
+<select class="form-select">
+<option>Investment Range</option>
+<option>₹10L - ₹25L</option>
+<option>₹25L - ₹50L</option>
+<option>₹50L+</option>
+</select>
+</div>
+
+<div class="col-12">
+<textarea rows="5"
+class="form-control"
+placeholder="Tell us about your interest"></textarea>
+</div>
+
+<div class="col-12 text-center">
+
+<button class="btn btn-ibaco btn-lg px-5">
+Submit Enquiry
+</button>
+
+</div>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CTA -->
+
+<section>
+
+<div class="container">
+
+<div class="cta">
+
+<h2 class="display-5 fw-bold">
+Build The Future With Ibaco
+</h2>
+
+<p class="lead mt-3 mb-4">
+Partner with a brand that delivers premium experiences and long-term growth.
+</p>
+
+<a href="#enquiry"
+class="btn btn-light btn-lg rounded-pill px-5">
+Become A Partner
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+<div class="row">
+
+<div class="col-lg-4">
+<h3>IBACO</h3>
+<p>Premium handcrafted ice cream experiences.</p>
+</div>
+
+<div class="col-lg-4 footer-links">
+<h5>Quick Links</h5>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="flavours.html">Flavours</a>
+<a href="contact.html">Contact</a>
+</div>
+
+<div class="col-lg-4">
+<h5>Franchise Support</h5>
+<p>franchise@ibaco.com</p>
+<p>1800-000-0000</p>
+</div>
+
+</div>
+
+<hr>
+
+<div class="text-center">
+© 2025 Ibaco Ice Cream. All Rights Reserved.
+</div>
+
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
